@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('piramideGame.jpg');
+    background-size: cover;
+    background-position: center;
+    animation: backgroundAnimation 20s infinite;
+  }
+  
+  @keyframes backgroundAnimation {
+    0% { background-color: #2c3e50; }
+    50% { background-color: #34495e; }
+    100% { background-color: #2c3e50; }
+  }
+  
+  .container {
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  .login-section, .game-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .login-section input {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    background-color: #333;
+    color: white;
+    width: 200px;
+  }
+  
+  button {
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 10px;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  
+  .support-btn {
+    background-color: #27ae60;
+  }
+  
+  .against-btn {
+    background-color: #e74c3c;
+  }
+  
+  button:hover {
+    transform: scale(1.1);
+  }
+  
+  .timer {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #f39c12;
+    animation: timerPulse 1s infinite alternate;
+  }
+  
+  @keyframes timerPulse {
+    0% { color: #f39c12; }
+    100% { color: #e74c3c; }
+  }
+  
+  .result {
+    margin-top: 20px;
+    font-size: 18px;
+    opacity: 0;
+    animation: fadeInResults 2s ease-in-out forwards;
+  }
+  
+  @keyframes fadeInResults {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  .user-info {
+    margin-top: 30px;
+  }
+  
+  h1, h2 {
+    font-size: 2rem;
+  }
+  

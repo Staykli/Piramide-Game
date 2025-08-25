@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Голосування</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="login-section">
+      <h1>Введіть пароль для доступу</h1>
+      <input type="password" id="password" placeholder="Пароль">
+      <button id="login-btn">Увійти</button>
+    </div>
+
+    <div class="game-section" style="display: none;">
+      <h1>Голосування</h1>
+      <p>Підтримайте або відхиліть кандидата</p>
+      <div id="vote-buttons" class="vote-buttons">
+        <button class="support-btn">Підтримати</button>
+        <button class="against-btn">Відхилити</button>
+      </div>
+      <p id="timer" class="timer"></p>
+      <div id="result" class="result"></div>
+
+      <div class="user-info">
+        <h2>Ваше ім'я: <span id="user-name"></span></h2>
+        <p>✅ Підтримали: <span id="support-count">0</span></p>
+        <p>❌ Відхилили: <span id="against-count">0</span></p>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
